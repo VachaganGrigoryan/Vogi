@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-macOS-arm64.zip"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-macOS-arm64.zip"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
   <img src="https://img.shields.io/badge/Windows-Coming_soon-8A8F98?style=for-the-badge&logo=windows&logoColor=white" alt="Windows: coming soon">
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
   <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Android.apk"><img src="https://img.shields.io/badge/Android-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
 </p>
 
@@ -54,7 +54,7 @@ With Homebrew:
 brew install --cask vachagangrigoryan/tap/vogi
 ```
 
-Or download [Vogi-macOS-arm64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-macOS-arm64.zip), unzip it and drag **Vogi** to Applications.
+Or download [Vogi-macOS-arm64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-macOS-arm64.zip), unzip it and drag **Vogi** to Applications.
 
 Vogi isn't notarized by Apple yet, so macOS blocks the first launch. Open **System Settings → Privacy & Security** and click **Open Anyway**. You only do this once.
 
@@ -68,9 +68,9 @@ Pick one:
 
 | Package | How to install |
 |---|---|
-| [AppImage](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.AppImage) (any distro) | `chmod +x Vogi-Linux-x86_64.AppImage && ./Vogi-Linux-x86_64.AppImage` |
-| [.deb](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-amd64.deb) (Ubuntu, Debian, Mint) | `sudo apt install ./Vogi-Linux-amd64.deb` |
-| [.tar.gz](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.tar.gz) (manual) | unpack and run `./vogi` |
+| [AppImage](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.AppImage) (any distro) | `chmod +x Vogi-Linux-x86_64.AppImage && ./Vogi-Linux-x86_64.AppImage` |
+| [.deb](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-amd64.deb) (Ubuntu, Debian, Mint) | `sudo apt install ./Vogi-Linux-amd64.deb` |
+| [.tar.gz](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.tar.gz) (manual) | unpack and run `./vogi` |
 
 Vogi uses your system's WebKitGTK 4.1 (Ubuntu 22.04+, Debian 12+, Fedora 39+). If the AppImage or tarball doesn't start, install it: `sudo apt install libwebkit2gtk-4.1-0` or `sudo dnf install webkit2gtk4.1`. Vogi keeps you signed in through your desktop's keyring (GNOME Keyring or KWallet).
 
