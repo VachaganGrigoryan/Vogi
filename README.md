@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-macOS-arm64.zip"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
-  <img src="https://img.shields.io/badge/Windows-Coming_soon-8A8F98?style=for-the-badge&logo=windows&logoColor=white" alt="Windows: coming soon">
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Windows-x64.zip"><img src="https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
   <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Android.apk"><img src="https://img.shields.io/badge/Android-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
 </p>
@@ -60,7 +60,9 @@ Vogi isn't notarized by Apple yet, so macOS blocks the first launch. Open **Syst
 
 ### Windows 10 and 11 (x64)
 
-Coming soon.
+Download [Vogi-Windows-x64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Windows-x64.zip), unzip it and run **Vogi.exe**. If SmartScreen warns you, choose **More info → Run anyway**. On Windows "N" editions, install the free Media Feature Pack first.
+
+> The Windows app is new and hasn't been tested much yet. Please [report problems](https://github.com/VachaganGrigoryan/Vogi/issues).
 
 ### Linux (x86-64)
 
