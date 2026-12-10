@@ -80,6 +80,16 @@ Vogi uses your system's WebKitGTK 4.1 (Ubuntu 22.04+, Debian 12+, Fedora 39+). I
 
 Download [Vogi-Android.apk](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Android.apk) on your phone and open it. Allow your browser or file manager to install apps when Android asks.
 
+### iPhone and iPad (test build, iOS 16.4+)
+
+Vogi isn't on the App Store yet. You can install a test build yourself with your own free Apple ID:
+
+1. On a Mac or Windows PC, install [Sideloadly](https://sideloadly.io) (or [AltStore](https://altstore.io)) and download [Vogi-iOS-unsigned.ipa](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.2/Vogi-iOS-unsigned.ipa).
+2. Connect your iPhone with a cable, drop the `.ipa` into Sideloadly, enter your Apple ID and press Start.
+3. On the iPhone, open Settings › General › VPN & Device Management, trust your Apple ID's developer profile, and turn on Settings › Privacy & Security › Developer Mode (the phone restarts).
+
+With a free Apple ID the app stops opening after 7 days: sideload it again (AltStore can refresh it over Wi-Fi). The test build has no push notifications, so messages and calls arrive only while Vogi is open, and you sign in with the email code.
+
 ## Good to know
 
 - Your account works on every device. Sign in with your email, and add a passkey later if you like.
