@@ -6,18 +6,18 @@
 
 <p align="center">
   Chats, spaces and calls with the people you work and hang out with.<br>
-  One app for your Mac, PC, Linux desktop and Android phone.
+  One app for your Mac, PC, Linux desktop and Android phone, or right in your browser.
 </p>
 
 <p align="center">
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-macOS-arm64.zip"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Windows-x64.zip"><img src="https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-macOS-arm64.zip"><img src="https://img.shields.io/badge/macOS-Download-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Windows-x64.zip"><img src="https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download for Linux"></a>
   <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Android.apk"><img src="https://img.shields.io/badge/Android-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest">All downloads and release notes</a>
+  <a href="https://app.vogi.am"><b>Open Vogi in your browser</b></a> · <a href="https://vogi.am">vogi.am</a> · <a href="https://github.com/VachaganGrigoryan/Vogi/releases/latest">All downloads and release notes</a>
 </p>
 
 <p align="center">
@@ -46,6 +46,10 @@
 
 ## Install
 
+### In your browser
+
+No install needed: open [app.vogi.am](https://app.vogi.am) in a recent Chrome, Edge, Firefox or Safari (iOS/macOS 16.4+). It works on phones too, with notifications and voice and video calls.
+
 ### macOS (Apple Silicon)
 
 With Homebrew:
@@ -54,13 +58,13 @@ With Homebrew:
 brew install --cask vachagangrigoryan/tap/vogi
 ```
 
-Or download [Vogi-macOS-arm64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-macOS-arm64.zip), unzip it and drag **Vogi** to Applications.
+Or download [Vogi-macOS-arm64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-macOS-arm64.zip), unzip it and drag **Vogi** to Applications.
 
 Vogi isn't notarized by Apple yet, so macOS blocks the first launch. Open **System Settings → Privacy & Security** and click **Open Anyway**. You only do this once.
 
 ### Windows 10 and 11 (x64)
 
-Download [Vogi-Windows-x64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Windows-x64.zip), unzip it and run **Vogi.exe**. If SmartScreen warns you, choose **More info → Run anyway**. On Windows "N" editions, install the free Media Feature Pack first.
+Download [Vogi-Windows-x64.zip](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Windows-x64.zip), unzip it and run **Vogi.exe**. If SmartScreen warns you, choose **More info → Run anyway**. On Windows "N" editions, install the free Media Feature Pack first.
 
 > The Windows app is new and hasn't been tested much yet. Please [report problems](https://github.com/VachaganGrigoryan/Vogi/issues).
 
@@ -70,9 +74,9 @@ Pick one:
 
 | Package | How to install |
 |---|---|
-| [AppImage](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.AppImage) (any distro) | `chmod +x Vogi-Linux-x86_64.AppImage && ./Vogi-Linux-x86_64.AppImage` |
-| [.deb](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-amd64.deb) (Ubuntu, Debian, Mint) | `sudo apt install ./Vogi-Linux-amd64.deb` |
-| [.tar.gz](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.0/Vogi-Linux-x86_64.tar.gz) (manual) | unpack and run `./vogi` |
+| [AppImage](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.AppImage) (any distro) | `chmod +x Vogi-Linux-x86_64.AppImage && ./Vogi-Linux-x86_64.AppImage` |
+| [.deb](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-amd64.deb) (Ubuntu, Debian, Mint) | `sudo apt install ./Vogi-Linux-amd64.deb` |
+| [.tar.gz](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-Linux-x86_64.tar.gz) (manual) | unpack and run `./vogi` |
 
 Vogi uses your system's WebKitGTK 4.1 (Ubuntu 22.04+, Debian 12+, Fedora 39+). If the AppImage or tarball doesn't start, install it: `sudo apt install libwebkit2gtk-4.1-0` or `sudo dnf install webkit2gtk4.1`. Vogi keeps you signed in through your desktop's keyring (GNOME Keyring or KWallet).
 
@@ -84,7 +88,7 @@ Download [Vogi-Android.apk](https://github.com/VachaganGrigoryan/Vogi/releases/l
 
 Vogi isn't on the App Store yet. You can install a test build yourself with your own free Apple ID:
 
-1. On a Mac or Windows PC, install [Sideloadly](https://sideloadly.io) (or [AltStore](https://altstore.io)) and download [Vogi-iOS-unsigned.ipa](https://github.com/VachaganGrigoryan/Vogi/releases/download/v0.1.2/Vogi-iOS-unsigned.ipa).
+1. On a Mac or Windows PC, install [Sideloadly](https://sideloadly.io) (or [AltStore](https://altstore.io)) and download [Vogi-iOS-unsigned.ipa](https://github.com/VachaganGrigoryan/Vogi/releases/latest/download/Vogi-iOS-unsigned.ipa).
 2. Connect your iPhone with a cable, drop the `.ipa` into Sideloadly, enter your Apple ID and press Start.
 3. On the iPhone, open Settings › General › VPN & Device Management, trust your Apple ID's developer profile, and turn on Settings › Privacy & Security › Developer Mode (the phone restarts).
 
